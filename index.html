@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BookingManager</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-light">
+
+    <div class="container mt-5">
+
+        <div class="card shadow p-4">
+
+            <h1 class="text-center mb-4">
+                BookingManager
+            </h1>
+
+            <form action="/guardar" method="POST">
+
+                <div class="mb-3">
+                    <label class="form-label">Cliente</label>
+
+                    <input
+                        type="text"
+                        name="cliente"
+                        class="form-control"
+                        required
+                    >
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Servicio</label>
+
+                    <input
+                        type="text"
+                        name="servicio"
+                        class="form-control"
+                        required
+                    >
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Hora</label>
+
+                    <input
+                        type="text"
+                        name="hora"
+                        class="form-control"
+                        required
+                    >
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Precio</label>
+
+                    <input
+                        type="number"
+                        name="precio"
+                        class="form-control"
+                        required
+                    >
+                </div>
+
+                <button class="btn btn-primary w-100">
+                    Guardar Cita
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
